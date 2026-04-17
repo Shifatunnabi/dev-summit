@@ -1,22 +1,72 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface-bright: #293957;
+  --color-surface-tint: #bbc7df;
+  --color-inverse-surface: #d7e2ff;
+  --color-tertiary-fixed: #ffdfa0;
+  --color-on-primary-container: #758096;
+  --color-error-container: #93000a;
+  --color-outline: #8f9097;
+  --color-surface-container-low: #081b38;
+  --color-surface-dim: #01132f;
+  --color-surface-container-lowest: #000d27;
+  --color-outline-variant: #45474c;
+  --color-on-primary-fixed: #101c2e;
+  --color-on-secondary-container: #92e5c7;
+  --color-tertiary-fixed-dim: #f6be39;
+  --color-on-error-container: #ffdad6;
+  --color-on-primary: #253144;
+  --color-inverse-on-surface: #20304e;
+  --color-on-error: #690005;
+  --color-on-surface: #d7e2ff;
+  --color-secondary-container: #026951;
+  --color-secondary: #84d6b9;
+  --color-error: #ffb4ab;
+  --color-on-tertiary-container: #a37900;
+  --color-surface-container: #0d1f3c;
+  --color-surface: #01132f;
+  --color-on-tertiary: #402d00;
+  --color-surface-container-high: #192a47;
+  --color-on-secondary: #00382a;
+  --color-primary: #bbc7df;
+  --color-on-secondary-fixed-variant: #00513e;
+  --color-surface-variant: #243553;
+  --color-secondary-fixed: #a0f3d4;
+  --color-primary-container: #0a1628;
+  --color-secondary-fixed-dim: #84d6b9;
+  --color-on-background: #d7e2ff;
+  --color-primary-fixed-dim: #bbc7df;
+  --color-on-surface-variant: #c5c6cd;
+  --color-tertiary: #f6be39;
+  --color-tertiary-container: #1f1400;
+  --color-on-primary-fixed-variant: #3c475b;
+  --color-on-tertiary-fixed-variant: #5c4300;
+  --color-background: #01132f;
+  --color-inverse-primary: #535f74;
+  --color-primary-fixed: #d7e3fc;
+  --color-on-secondary-fixed: #002117;
+  --color-surface-container-highest: #243553;
+  --color-on-tertiary-fixed: #261a00;
+
+  --radius-DEFAULT: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+
+  --font-headline: var(--font-newsreader);
+  --font-body: var(--font-inter);
+  --font-label: var(--font-inter);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+.prestige-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent 0%, #D4A017 50%, transparent 100%);
+    opacity: 0.5;
+}
+.banknote-texture {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M54.627 0l.83.83L.83 55.457l-.83-.83L54.627 0zm-2.737 0l.83.83L0 52.72l-.83-.83L51.89 0zm-2.737 0l.83.83L0 49.983l-.83-.83L49.153 0zm-2.737 0l.83.83L0 47.246l-.83-.83L46.416 0zm-2.737 0l.83.83L0 44.51l-.83-.83L43.68 0zm-2.737 0l.83.83L0 41.772l-.83-.83L40.943 0zm-2.737 0l.83.83L0 39.035l-.83-.83L38.206 0zm-2.737 0l.83.83L0 36.3l-.83-.83L35.47 0zm-2.737 0l.83.83L0 33.562l-.83-.83L32.733 0zm-2.737 0l.83.83L0 30.825l-.83-.83L30 0zm-2.737 0l.83.83L0 28.088l-.83-.83L27.26 0zm-2.737 0l.83.83L0 25.35l-.83-.83L24.524 0zm-2.737 0l.83.83L0 22.614l-.83-.83L21.787 0zm-2.737 0l.83.83L0 19.877l-.83-.83L19.05 0zm-2.737 0l.83.83L0 17.14l-.83-.83L16.313 0zm-2.737 0l.83.83L0 14.402l-.83-.83L13.576 0zm-2.737 0l.83.83L0 11.666l-.83-.83L10.84 0zm-2.737 0l.83.83L0 8.93l-.83-.83L8.103 0zM5.366 0l.83.83L0 6.192l-.83-.83L5.366 0zM2.63 0l.83.83L0 3.456l-.83-.83L2.63 0z' fill='%23D4A017' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
 }
 
 body {
